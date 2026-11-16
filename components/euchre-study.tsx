@@ -36,7 +36,7 @@ export default function EuchreStudy() {
  return <article id="euchre" className="project-study euchre-study" aria-labelledby="euchre-title">
   <header className="study-heading">
    <div className="course-mark"><img src="/images/umich-logo.png" alt="University of Michigan"/><span className="eyebrow">EECS 280 · UNIVERSITY OF MICHIGAN</span></div>
-   <div className="euchre-intro-layout"><div className="euchre-intro-copy"><h2 id="euchre-title">Euchre</h2>
+   <div className="euchre-intro-layout"><div className="euchre-intro-copy"><h2 id="euchre-title">C++ Game Development / Euchre</h2>
    <ul className="study-tags" aria-label="Project topics"><li>C++ · OOP</li><li>Abstract data types</li><li>Inheritance & polymorphism</li><li>Virtual functions</li><li>JavaScript</li></ul>
    <p>Euchre is a card game popular in Michigan. I built the original game in <strong>C++ for EECS 280</strong>, then took it a step further outside class: using <strong>vibe coding to develop the UI and launch a playable web version</strong>.</p>
    <a className="text-link" href={gameUrl} target="_blank" rel="noopener noreferrer">Play Euchre <ArrowIcon direction="up-right"/></a>
